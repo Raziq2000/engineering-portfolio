@@ -1,0 +1,61 @@
+:root {
+  /* =================================
+     COLOUR PALETTE
+  ================================= */
+
+  --color-background: #0B0F19;
+  --color-surface: #111827;
+  --color-elevated: #1F2937;
+
+  --color-primary: #3B82F6;
+  --color-primary-hover: #60A5FA;
+
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+
+  --color-border: #293548;
+
+  /* =================================
+     TYPOGRAPHY
+  ================================= */
+
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.75rem;
+
+  /* =================================
+     SPACING
+  ================================= */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* =================================
+     BORDER RADIUS
+  ================================= */
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* =================================
+     LAYOUT
+  ================================= */
+
+  --container-width: 50000px;
+}
