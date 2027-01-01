@@ -525,7 +525,7 @@ section h2 {
   font-family: var(--font-heading);
   font-size: 1.6rem;
   margin-bottom: 16px;
-  text-align: left;
+
 }
 
 .contact-info p {
@@ -538,7 +538,7 @@ section h2 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 220px;
+  max-width: auto;
   padding: 14px 18px;
   background: var(--color-primary);
   color: white;

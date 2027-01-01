@@ -2,6 +2,7 @@
 import Navbar from './components/Navbar';
 import './App.css';
 import ProjectShowcase from './components/ProjectShowcase';
+import AchievementShowcase from './components/AchievementShowcase';
 
 function App() {
   return (
@@ -16,7 +17,7 @@ function App() {
             </span>
 
             <h1>
-              Hi, I'm <span>Raziq Azman.</span>
+              <span>Hi, I'm Raziq Azman.</span>
             </h1>
 
             <h2>
@@ -310,9 +311,7 @@ function App() {
 
         <ProjectShowcase />
 
-        <section id="achievements">
-          <h2>Achievements</h2>
-        </section>
+        <AchievementShowcase />
 
         <section id="contact">
           <div className="contact-header">
@@ -334,21 +333,26 @@ function App() {
                 or simply a conversation about technology, feel free
                 to reach out.
               </p>
-
-              <a href="mailto:YOUR_EMAIL@example.com" className="contact-email">
-                <span>Email Me</span>
-                <span>↗</span>
-              </a>
             </div>
 
             <div className="contact-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/muhammad-raziq-bin-azman-0a1045213/" target="_blank" rel="noreferrer">
                 <span>LinkedIn</span>
                 <span>↗</span>
               </a>
 
-              <a href="https://github.com/" target="_blank" rel="noreferrer">
+              <a href="https://github.com/Raziq2000" target="_blank" rel="noreferrer">
                 <span>GitHub</span>
+                <span>↗</span>
+              </a>
+
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=raziqworkbusiness@gmail.com"
+                target="_blank"
+                rel="noreferrer"
+                className="contact-email"
+              >
+                <span>Email Me</span>
                 <span>↗</span>
               </a>
             </div>

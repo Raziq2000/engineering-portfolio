@@ -134,6 +134,38 @@ const projects = [
 
     technologies: ['Arduino', 'LabVIEW', 'MIT App Inventor', 'Schematic Design', 'Battery Monitoring & Testing'],
   },
+
+  {
+    number: '05',
+    title: 'Enchic Trolley: A Smart Desk For The Professor',
+    category: 'Hardware & Electrical Engineering',
+    description: 'An adjustable smart desk designed to accommodate professors of different heights, combining ergonomic functionality with subtle integrated features for a more comfortable and convenient working experience.',
+    image: '/projects/enchic-trolley.jpg',
+
+    images: [
+      {
+        src: '/projects/enchic-trolley2.jpg',
+        caption: 'Enchic Trolley Design',
+      },
+      {
+        src: '/projects/enchic-trolley3.jpg',
+        caption: 'Product Concept Sketches',
+      },
+    ],
+
+    overview:
+      'Enchic Trolley is an ergonomically designed adjustable desk developed with professors in mind. Its adjustable height allows users of different heights to customise their working position for improved comfort and accessibility. Beyond its primary function, the desk incorporates several subtle features that enhance everyday usability while maintaining a clean and practical design. The overall concept focuses on combining ergonomics, functionality and thoughtful product design into a versatile workstation.',
+
+    contributions: [
+      'Led the team throughout the design and development process, coordinating ideas and translating concepts into a functional desk design',
+      'Handled electrical wiring and component integration to support the desks electronic features.',
+      'Designed and 3D-printed custom components for the desk, ensuring proper fit and functionality.',
+      'Operated wood-cutting machinery to fabricate the desks physical structure and components',
+      'Participated in assembling the desk and testing its functionality, ensuring the different mechanical and electrical elements worked together.ski',
+    ],
+
+    technologies: ['Electrical Wiring & Circuit Integration', 'Autodesk Fusion', 'Woodworking & Machine Operation', 'Hardware Integration & Testing', 'Mechanical Assembly'],
+  },
 ];
 
 
